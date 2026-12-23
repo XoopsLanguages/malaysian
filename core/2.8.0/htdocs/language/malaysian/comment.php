@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Lumpuhkan komen');
 define('_CM_USER', 'Nama');
 define('_CM_EMAIL', 'E-mel');
 define('_CM_URL', 'Laman web');
+
+// ---- scaffolded for [malaysian] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Komen tidak dapat disimpan.');

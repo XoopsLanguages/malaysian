@@ -79,7 +79,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'Mesej peribadi');
 define('_MI_SYSTEM_MENUS_ACTIVE', 'Dayakan Sistem Menu');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Dayakan sistem pengurusan menu terbina dalam untuk navigasi tapak');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Aktifkan pentadbiran Bahasa');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Urus daftar lokal, pek bahasa, semakan kesihatan, dan pengatasan terjemahan tapak.');
 define('_MI_SYSTEM_BNAME14', 'Penukar Bahasa');

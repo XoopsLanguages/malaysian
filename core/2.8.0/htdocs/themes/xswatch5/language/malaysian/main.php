@@ -116,3 +116,7 @@ define('THEME_OL_MEMBERS', 'Ahli');
 define('THEME_OL_MEMBER', 'Ahli');
 define('THEME_OL_GUESTS', 'Tetamu');
 define('THEME_OL_GUEST', 'Tetamu');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_MENUS', 'Menu');
+define('THEME_TOOLBAR_LANGUAGES', 'Bahasa');

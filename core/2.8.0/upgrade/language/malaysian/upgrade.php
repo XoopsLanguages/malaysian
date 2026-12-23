@@ -37,3 +37,6 @@ define('_CONTINUE', 'Teruskan');
 define('XOOPS_ERROR_ENCOUNTERED', 'Ralat');
 define('XOOPS_ERROR_SEE_BELOW', 'Lihat di bawah untuk mesej.');
 define('_FILE_ACCESS_ERROR', 'Tidak dapat mengakses fail %s');
+
+// ---- scaffolded for [malaysian] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Togol navigasi');

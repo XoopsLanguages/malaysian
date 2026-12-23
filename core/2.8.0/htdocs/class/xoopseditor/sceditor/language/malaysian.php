@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Lebar:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Tinggi:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Pautan wiki');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Halaman wiki:');
+
+// ---- scaffolded for [malaysian] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'Audio MP3');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'URL MP3 (https://.../file.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'Imej tidak dapat dimuat naik:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'Imej lebih besar daripada yang dibenarkan oleh kategori imej ini.');

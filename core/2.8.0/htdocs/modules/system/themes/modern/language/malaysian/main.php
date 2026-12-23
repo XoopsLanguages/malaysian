@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Pautan');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Item');
+
+// ---- scaffolded for [malaysian] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Tiada nasihat keselamatan yang diterbitkan meliputi versi yang dipasang (disemak dengan Packagist).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Semakan nasihat keselamatan tidak tersedia.');

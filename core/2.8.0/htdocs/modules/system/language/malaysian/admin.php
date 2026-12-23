@@ -70,3 +70,7 @@ define('_AM_SYSTEM_USAGE', 'Penggunaan');
 define('_AM_SYSTEM_ACTIVE', 'Aktif');
 define('_AM_SYSTEM_MENUS', 'Menu');
 define('_AM_SYSTEM_MENUS_DESC', 'Urus menu navigasi tapak');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', 'Bahasa');
+define('_AM_SYSTEM_LANGUAGES_DESC', 'Urus lokal antara muka yang dipasang, status pek bahasa dan penggantian terjemahan laman.');

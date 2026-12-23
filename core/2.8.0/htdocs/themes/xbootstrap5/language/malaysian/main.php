@@ -68,3 +68,35 @@ define('THEME_ACCOUNT_TOOLBAR', 'Bar Alat');
 //2.7.1
 //Comment view options (used by modules/system/system_comments_controls.tpl)
 define('THEME_COMMENT_OPTIONS', 'Pilihan Paparan Komen');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', 'Suntingan Blok');
+define('THEME_TOOLBAR_EDIT_THIS_BLOCK', 'Sunting blok ini');
+define('THEME_TOOLBAR_SETTINGS', 'Tetapan');
+define('THEME_TOOLBAR_CONTROL_PANEL', 'Panel Kawalan');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', 'Konfigurasi Sistem');
+define('THEME_TOOLBAR_PREFERENCES', 'Keutamaan');
+define('THEME_TOOLBAR_SYSTEM_MODULE', 'Modul Sistem');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', 'Tetapan Umum');
+define('THEME_TOOLBAR_MENUS', 'Menu');
+define('THEME_TOOLBAR_LANGUAGES', 'Bahasa');
+define('THEME_TOOLBAR_TOOLS', 'Alatan');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', 'Pilihan Sistem');
+define('THEME_TOOLBAR_MODULES', 'Modul');
+define('THEME_TOOLBAR_BLOCKS', 'Blok');
+define('THEME_TOOLBAR_TEMPLATES', 'Templat');
+define('THEME_TOOLBAR_MAINTENANCE', 'Penyelenggaraan');
+define('THEME_TOOLBAR_DEBUGMODE', 'Mod Nyahpepijat');
+define('THEME_TOOLBAR_THIS_MODULE', 'Modul Ini');
+define('THEME_TOOLBAR_USER_TOOLS', 'Pengguna');
+define('THEME_TOOLBAR_USERS', 'Pengguna-pengguna');
+define('THEME_TOOLBAR_GROUPS', 'Kumpulan');
+define('THEME_TOOLBAR_RANKS', 'Pangkat');
+define('THEME_TOOLBAR_FIND', 'Cari');
+define('THEME_TOOLBAR_MAIL', 'Mel');
+define('THEME_TOOLBAR_COMMENTS', 'Komen');
+define('THEME_TOOLBAR_IMAGE_TOOLS', 'Imej');
+define('THEME_TOOLBAR_IMAGES', 'Imej-imej');
+define('THEME_TOOLBAR_AVATARS', 'Avatar');
+define('THEME_TOOLBAR_SMILIES', 'Smiley');
+define('THEME_TOOLBAR_BANNERS', 'Sepanduk');

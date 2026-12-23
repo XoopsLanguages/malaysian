@@ -311,3 +311,33 @@ define('_MD_AM_TWOFACTORMODE', 'Pengesahan dua faktor');
 define('_MD_AM_TWOFACTORMODEDSC', 'Mati menjeda setiap cabaran faktor kedua sambil mengekalkan pendaftaran setiap ahli. Pilihan membenarkan ahli mendaftar aplikasi pengesahan atau kod e-mel, dan mencabar ahli yang telah mendaftar.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'Mati (dijeda)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Pilihan');
+
+// ---- scaffolded for [malaysian] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'Editor');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'Butang bar alat SCEditor');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'Butang yang dipaparkan dalam bar alat SCEditor. Butang mengekalkan susunan dan pengumpulan piawainya; nyahpilih butang untuk menyembunyikannya. Butang mp3 hanya muncul apabila sambungan mp3 dihidupkan dalam config.php textsanitizer (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'Pemalam SCEditor');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'Pemalam SCEditor pilihan untuk dimuatkan: autosave (memulihkan teks yang belum dihantar), autoyoutube (menukar pautan YouTube yang ditampal menjadi video), plaintext (tampal sebagai teks biasa), undo (sejarah buat asal/buat semula).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'Dayakan emotikon dalam SCEditor?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'Memaparkan butang emotikon dan menukar kod smiley menjadi imej semasa menaip. Smiley datang daripada Sistem > Smiley.');
+define('_MD_AM_SCEDITOR_RESIZE', 'Benarkan SCEditor diubah saiz?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'Membolehkan pengguna menyeret tepi bawah untuk mengubah saiz editor.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'Besarkan SCEditor mengikut kandungan?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'Menjadikan editor lebih tinggi secara automatik apabila teks bertambah.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'Dayakan semakan ejaan dalam SCEditor?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'Menggunakan penyemak ejaan pelayar semasa menaip.');
+define('_MD_AM_SCEDITOR_WIDTH', 'Lebar SCEditor');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'Lebar lalai, contohnya 100% atau 600px. Modul yang menetapkan lebarnya sendiri mengekalkannya.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'Tinggi SCEditor');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'Tinggi lalai, contohnya 400px. Modul yang menetapkan tingginya sendiri mengekalkannya.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'Kategori imej seret-lepas SCEditor');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'ID kategori imej yang menerima imej yang diseret-lepas atau ditampal ke dalam editor (lihat Sistem > Imej). 0 mematikan ciri ini. Hanya pengguna yang log masuk dan dibenarkan memuat naik ke kategori itu boleh melepaskan imej.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— Lalai laman —');

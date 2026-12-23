@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [malaysian] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Tunjukkan kata laluan');
+define('_HIDE_PASSWORD', 'Sembunyikan kata laluan');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Akaun tidak disimpan: tahapnya yang semasa tidak dapat dibaca. Sila cuba lagi.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Akaun tidak diaktifkan: peranti yang diingati tidak dapat dilupakan. Sila cuba lagi.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Akaun tidak disimpan: tahapnya telah diubah oleh orang lain sementara itu. Muat semula akaun dan cuba lagi.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Akaun tidak dapat disimpan.');

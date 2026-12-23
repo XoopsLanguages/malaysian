@@ -19,7 +19,7 @@ $content = '
 <h3>Keperluan</h3>
 <ul>
     <li>WWW Pelayan (<a href="https://www.apache.org/" rel="external">Apache</a>, <a href="https://www.nginx.com/" rel="external">NGINX</a>, IIS, dsb)</li>
-    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.2 atau lebih tinggi, 8.4+ disyorkan</li>
+    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.4 atau lebih tinggi, 8.5+ disyorkan</li>
     <li><a href="https://www.mysql.com/" rel="external">MySQL</a> 5.7.8 atau lebih tinggi, 8.4.5+ disyorkan </li>
 </ul>
 <h3>Sebelum anda install</h3>

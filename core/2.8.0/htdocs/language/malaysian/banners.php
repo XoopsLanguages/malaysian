@@ -47,3 +47,8 @@ define('_BANNERS_NO_FLASH', '>Maaf, fail Flash (.swf) tidak lagi disokong. Sila 
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'Log keluar daripada panel iklan');
+
+// ---- scaffolded for [malaysian] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Log keluar daripada kawasan pelanggan sepanduk?');
+define('_BANNERS_LOGGED_OUT', 'Anda telah log keluar daripada kawasan pelanggan sepanduk.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Hantar statistik sepanduk %d ke alamat e-mel akaun anda?');

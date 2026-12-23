@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "Sekat 'Kandungan Menunggu' dita
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Ketinggian Blok (baris)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Bahasa');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Paparan bahasa');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Grid bendera');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Bendera dan nama asli');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Nama asli sahaja');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Senarai juntai bawah');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Lajur (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Lebar bendera dalam piksel (16–48)');

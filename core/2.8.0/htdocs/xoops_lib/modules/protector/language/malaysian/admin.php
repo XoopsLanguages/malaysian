@@ -11,7 +11,7 @@ define('_AM_TH_EJEN', 'AGENT');
 define('_AM_TH_TYPE', 'Jenis');
 define('_AM_TH_DESCRIPTION', 'Penerangan');
 define('_AM_TH_BADIPS','IP Buruk<br><br><span style="font-weight:normal;">Tulis setiap IP satu baris<br>kosong bermakna semua IP dibenarkan</span>');
-define('_AM_TH_GROUP1IPS','IP Dibenarkan untuk Kumpulan=1<br><br><span style="font-weight:normal;">Tulis setiap IP satu baris.<br>192.168. bermakna 192.168.*<br>kosong bermakna semua IP dibenarkan</span>');
+define('_AM_TH_GROUP1IPS','IP yang dibenarkan untuk Group=1<br><br><span style="font-weight:normal;">Masukkan satu alamat atau awalan setiap baris. Awalan berakhir dengan titik atau titik bertindih (192.168. atau 2001:db8:).<br>Sertakan IP semasa anda atau biarkan kosong untuk membenarkan semua IP.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Log padat');
 define('_AM_BUTTON_COMPACTLOG', 'Padatkan!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Rekod pendua (IP,Jenis) akan dialih keluar');
@@ -69,3 +69,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'Jam Terakhir');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [malaysian] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Tiada senarai yang disimpan. Masukkan alamat atau awalan Kumpulan 1 yang sah yang merangkumi IP semasa anda, atau biarkan medan kosong untuk membenarkan semua IP.');

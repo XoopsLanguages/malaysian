@@ -124,3 +124,21 @@ define('_US_DESCRIPTIONMAX', 'Panjang maksimum: %s');
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Adakah anda pasti mahu log keluar?');
 
+
+// ---- scaffolded for [malaysian] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'Kata laluan mengandungi aksara yang tidak boleh digunakan.');
+define('_US_PWDTOOLONG', 'Kata laluan melebihi panjang maksimum.');
+define('_US_FORGETDEVICES', 'Lupakan peranti yang diingati');
+define('_US_FORGETDEVICES_CONFIRM', 'Hentikan setiap peranti yang mengingati akaun ini daripada log masuk secara automatik? Setiap peranti akan meminta kata laluan anda pada kali seterusnya. Sesi yang sudah dibuka pada peranti lain kekal terbuka sehingga tamat; tukar kata laluan anda untuk menamatkannya juga.');
+define('_US_FORGETDEVICES_DONE', 'Peranti anda yang diingati telah dilupakan. Setiap peranti akan meminta kata laluan anda pada kali seterusnya.');
+define('_US_FORGETDEVICES_FAILED', 'Peranti anda yang diingati tidak dapat dilupakan. Sila cuba lagi kemudian.');
+define('_US_REMEMBER_NOT_CLEARED', 'Log masuk yang diingati pada peranti ini tidak dapat dipadamkan pada pelayan. Pemiliknya boleh menghentikannya dengan “Lupakan peranti yang diingati” dalam tetapan akaun mereka.');
+define('_US_LOGOUT_UNCONFIRMED', 'Peranti ini telah log keluar, tetapi laman web tidak dapat mengesahkan bahawa log masuk yang diingatinya telah dibatalkan. Jika anda fikir kuki telah disalin, gunakan “Lupakan peranti yang diingati” atau tukar kata laluan anda.');
+define('_US_REMEMBER_NOT_SAVED', 'Anda telah log masuk, tetapi peranti ini tidak dapat diingati. Anda akan diminta kata laluan pada kali seterusnya.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Juruweb');
+define('_US_GROUP_USERS', 'Pengguna Berdaftar');
+define('_US_GROUP_ANONYMOUS', 'Pengguna Tanpa Nama');
+define('_US_LANGUAGE', 'Bahasa');
+define('_US_LANGUAGE_DESC', 'Pilih bahasa yang digunakan untuk akaun anda.');

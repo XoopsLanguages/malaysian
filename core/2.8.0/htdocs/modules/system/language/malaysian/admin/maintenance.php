@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Semak jadual');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Analisis jadual');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'rekod');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Optimumkan jadual');
+
+// ---- scaffolded for [malaysian] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Direktori longgokan tidak dapat dicipta atau dilindungi, jadi tiada longgokan ditulis.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Longgokan telah ditulis, tetapi kebenarannya tidak dapat dihadkan kepada pemilik sahaja (0600). Semak fail sebelum membiarkannya pada pelayan.');

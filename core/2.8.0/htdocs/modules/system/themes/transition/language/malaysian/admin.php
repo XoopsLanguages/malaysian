@@ -56,3 +56,9 @@ define('_OXYGEN_HELP_DESC_3', 'Jika anda memerlukan lebih banyak bantuan dan mak
 
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Pakej Composer');
+
+// ---- scaffolded for [malaysian] from english/htdocs/modules/system/themes/transition/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'Editor');
+define('_OXYGEN_DARK_MODE', 'Mod gelap');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'Tiada nasihat keselamatan yang diterbitkan meliputi versi yang dipasang (disemak dengan Packagist).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Semakan nasihat keselamatan tidak tersedia.');
