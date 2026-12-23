@@ -82,4 +82,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Dayakan sistem pengurusan menu terbina d
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Aktifkan pentadbiran Bahasa');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Urus daftar lokal, pek bahasa, semakan kesihatan, dan pengatasan terjemahan tapak.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'Mula dalam bahasa pelayar');
 define('_MI_SYSTEM_BNAME14', 'Penukar Bahasa');

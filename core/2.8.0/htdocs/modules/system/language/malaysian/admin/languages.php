@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'Bendera (pilihan)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Bendera automatik (berdasarkan bahasa)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Bendera ditetapkan secara automatik. Pilih PNG tempatan daripada imej/bendera untuk mengatasinya, atau kosongkan nama fail untuk memulihkan pilihan automatik.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Bendera ditetapkan secara automatik. Pilih bendera lain daripada images/flags, atau bendera automatik untuk kembali.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Muat turun keputusan');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'Dimuat turun dan dipasang');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP dihantar ke penyemak imbas (tidak dipasang)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', 'Fail sumber %d dikemas kini. Sandar
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Pratonton kod');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Tapis mengikut nama atau kod bahasa');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Dipilih (termasuk baris tersembunyi):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Paparkan bahasa pelayar kepada pelawat baharu, jika ia didayakan di sini');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'Jika tidak, pelawat baharu melihat bahasa lalai. Blok bahasa dan bahasa dalam profil pengguna sentiasa diutamakan.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'Bersihkan cache terjemahan');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Muat semula terjemahan selepas suntingan manual. Juga mengosongkan semua cache output Smarty yang diberikan.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'Terjemahan dan cache output Smarty yang diberikan dikosongkan.');
